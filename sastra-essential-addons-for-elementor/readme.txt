@@ -393,10 +393,10 @@ Feel free to contact us anytime via [Support](https://fastthemes.com/support/?re
 New Features
 
 * Added new prebuilt websites:
-  * [**Assetrise**](https://themes.templatescoder.com/sastra-addon/assetrise/) 
-  * [**The Formula**](https://themes.templatescoder.com/sastra-addon/the-formula/)
-  * [**Workora**](https://themes.templatescoder.com/sastra-addon/workora/)
-  * [**Northstone**](https://themes.templatescoder.com/sastra-addon/northstone/)
+  * [**Modern Real Estate**](https://spexoaddons.com/templates/modern-real-estate-elementor-template/) 
+  * [**Skincare Products**](https://spexoaddons.com/templates/skincare-product-elementor-template/)
+  * [**Architect**](https://spexoaddons.com/templates/architect-elementor-template/)
+  * [**Property Rental**](https://spexoaddons.com/templates/property-rental-elementor-template/)
 
 
 = 1.0.37 - 09-July-2026 =
