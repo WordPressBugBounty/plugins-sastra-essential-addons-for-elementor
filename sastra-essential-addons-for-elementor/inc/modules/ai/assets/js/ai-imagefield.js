@@ -139,7 +139,7 @@
                 if (!apiKeyValid) {
                     var settingsUrl = window.SpexoAiImageField && window.SpexoAiImageField.settings_url
                         ? window.SpexoAiImageField.settings_url
-                        : '/wp-admin/admin.php?page=spexo-ai-settings';
+                        : '/wp-admin/admin.php?page=spexo-welcome&tab=settings#ai-settings';
                     var $errorMessage = $('<div class="spexo-ai-image-error-message"></div>').css({
                         background: '#e7f3fe',
                         color: '#084d7a',

@@ -389,7 +389,7 @@
                     });
                     var settingsUrl = window.SpexoAiTextField && window.SpexoAiTextField.settings_url
                         ? window.SpexoAiTextField.settings_url
-                        : '/wp-admin/admin.php?page=spexo-ai-settings';   
+                        : '/wp-admin/admin.php?page=spexo-welcome&tab=settings#ai-settings';   
                     $errorMessage.html(
                         '<span>OpenAI API key is missing or invalid. Please configure your API key in AI Settings.</span>' +
                         '<a href="' + settingsUrl + '" style="color:#0073aa;text-decoration:underline;white-space:nowrap;margin-left:10px;" target="_blank">Settings</a>'
@@ -417,7 +417,7 @@
                     });
                     var settingsUrl = window.SpexoAiTextField && window.SpexoAiTextField.settings_url
                         ? window.SpexoAiTextField.settings_url
-                        : '/wp-admin/admin.php?page=spexo-ai-settings';   
+                        : '/wp-admin/admin.php?page=spexo-welcome&tab=settings#ai-settings';   
                     $errorMessage.html(
                         '<span>Daily token limit reached. Please try again tomorrow or increase the limit in AI Settings.</span>' +
                         '<a href="' + settingsUrl + '" style="color:#0073aa;text-decoration:underline;white-space:nowrap;margin-left:10px;" target="_blank">Settings</a>'
@@ -587,7 +587,7 @@
                     });
                     var settingsUrl = window.SpexoAiTextField && window.SpexoAiTextField.settings_url
                         ? window.SpexoAiTextField.settings_url
-                        : '/wp-admin/admin.php?page=spexo-ai-settings';   
+                        : '/wp-admin/admin.php?page=spexo-welcome&tab=settings#ai-settings';   
                     $errorMessage.html(
                         '<span>OpenAI API key is missing or invalid. Please configure your API key in AI Settings.</span>' +
                         '<a href="' + settingsUrl + '" style="color:#0073aa;text-decoration:underline;white-space:nowrap;margin-left:10px;" target="_blank">Settings</a>'
@@ -615,7 +615,7 @@
                     });
                     var settingsUrl = window.SpexoAiTextField && window.SpexoAiTextField.settings_url
                         ? window.SpexoAiTextField.settings_url
-                        : '/wp-admin/admin.php?page=spexo-ai-settings';   
+                        : '/wp-admin/admin.php?page=spexo-welcome&tab=settings#ai-settings';   
                     $errorMessage.html(
                         '<span>Daily token limit reached. Please try again tomorrow or increase the limit in AI Settings.</span>' +
                         '<a href="' + settingsUrl + '" style="color:#0073aa;text-decoration:underline;white-space:nowrap;margin-left:10px;" target="_blank">Settings</a>'

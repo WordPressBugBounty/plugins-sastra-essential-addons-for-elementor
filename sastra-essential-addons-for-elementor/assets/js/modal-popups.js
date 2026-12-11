@@ -117,7 +117,7 @@
 					var idleTimer = null,
 						inactivityTime = settings.popup_inactivity_time * 1000;
 
-					$( '*' ).bind( 'mousemove click keyup scroll resize', function () {
+					$( document ).on( 'mousemove click keyup scroll resize', function () {
 						if ( popup.hasClass( 'tmpcoder-popup-open' ) ) {
 							return;
 						}

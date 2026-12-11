@@ -1654,7 +1654,7 @@ jQuery(document).ready(function( $ ) {
 		}
 		$('.tmpcoder-theme-welcome').css('opacity','1');
 
-		$.post( 'options.php', settings ).error(function() {
+		$.post( 'options.php', settings ).fail(function() {
 			// alert('error');
 			if (loaderSelector && window.tmpcoderCommonLoader && typeof window.tmpcoderCommonLoader.hide === 'function') {
 				window.tmpcoderCommonLoader.hide(loaderSelector);
@@ -1662,7 +1662,7 @@ jQuery(document).ready(function( $ ) {
 				$loader.fadeOut();
 			}
 			$('.tmpcoder-theme-welcome').css('opacity','1');
-		}).success(function() {
+		}).done(function() {
 			if (loaderSelector && window.tmpcoderCommonLoader && typeof window.tmpcoderCommonLoader.hide === 'function') {
 				window.tmpcoderCommonLoader.hide(loaderSelector);
 			} else {

@@ -680,7 +680,7 @@
 						previewIframe.find('.tmpcoder-tplib-popup-overlay').remove();
 						previewIframe.find('#tmpcoder-library-btn').removeAttr('data-filter');
 					});
-				}).success(function() {
+				}).done(function() {
 					let block = 'blocks' === activeTab ? template : '',
 						section = 'sections' === activeTab ? template : '';
 

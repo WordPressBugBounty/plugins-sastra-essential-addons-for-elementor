@@ -126,7 +126,7 @@ class Spexo_AI_Alt_Text_Generator {
         wp_enqueue_script(
             'spexo-ai-media-alt-text',
             TMPCODER_PLUGIN_URI . 'inc/modules/ai/assets/js/ai-alt-text-media' . $js_ext,
-            ['jquery'],
+            ['jquery', 'media-views', 'underscore', 'wp-util'],
             TMPCODER_PLUGIN_VER,
             true
         );
@@ -140,7 +140,7 @@ class Spexo_AI_Alt_Text_Generator {
             'generating_text' => esc_html__('Generate with Spexo AI', 'sastra-essential-addons-for-elementor'),
             'error_text' => esc_html__('Error', 'sastra-essential-addons-for-elementor'),
             'has_api_key' => $has_api_key,
-            'settings_url' => admin_url('admin.php?page=spexo-ai-settings'),
+            'settings_url' => esc_url_raw( admin_url( 'admin.php?page=spexo-welcome&tab=settings#ai-settings' ) ),
         ]);
     }
 
@@ -195,7 +195,7 @@ class Spexo_AI_Alt_Text_Generator {
             } else {
                 printf(
                     '<a href="%s" class="button button-secondary button-small" target="_blank">%s</a>',
-                    esc_url(admin_url('admin.php?page=spexo-ai-settings')),
+                    esc_url( admin_url( 'admin.php?page=spexo-welcome&tab=settings#ai-settings' ) ),
                     esc_html__('Set API Key', 'sastra-essential-addons-for-elementor')
                 );
                 echo '<span class="spexo-ai-alt-text-result spexo-ai-status-inline"></span>';

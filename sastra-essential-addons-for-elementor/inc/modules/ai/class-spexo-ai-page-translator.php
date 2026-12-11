@@ -95,7 +95,7 @@ class Spexo_AI_Page_Translator {
             'translate_nonce' => wp_create_nonce('spexo_ai_translate_text_nonce'),
             'generate_nonce' => wp_create_nonce('spexo_ai_generate_text_nonce'),
             'is_pro' => tmpcoder_is_availble(),
-            'settings_url' => admin_url('admin.php?page=spexo-ai-settings'),
+            'settings_url' => esc_url_raw( admin_url( 'admin.php?page=spexo-welcome&tab=settings#ai-settings' ) ),
             'icon_url' => TMPCODER_PLUGIN_URI . 'inc/modules/ai/assets/images/ai-translator.svg',
             'plugin_url' => TMPCODER_PLUGIN_URI,
             'languages' => $this->get_supported_languages(),

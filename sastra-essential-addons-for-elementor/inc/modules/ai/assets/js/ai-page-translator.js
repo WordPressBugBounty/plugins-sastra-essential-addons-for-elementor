@@ -928,7 +928,7 @@
     function showApiKeyErrorDelayed(title, message) {
         var settingsUrl = window.SpexoAiPageTranslator && window.SpexoAiPageTranslator.settings_url
             ? window.SpexoAiPageTranslator.settings_url
-            : '/wp-admin/admin.php?page=spexo-ai-settings';
+            : '/wp-admin/admin.php?page=spexo-welcome&tab=settings#ai-settings';
         
         var $overlay = $('<div class="spexo-translator-overlay"></div>');
         var $popup = $('<div class="spexo-translator-popup"></div>');

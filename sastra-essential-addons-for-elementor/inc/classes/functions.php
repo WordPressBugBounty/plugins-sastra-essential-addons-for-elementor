@@ -2709,6 +2709,9 @@ if (!function_exists('tmpcoder_avoid_elementor_redirection')) {
 	function tmpcoder_avoid_elementor_redirection($plugin) {
 	    if ($plugin == 'elementor/elementor.php') {
 	        delete_transient( 'elementor_activation_redirect' );
+	        // New Elementor onboard (forced admin redirect).
+	        delete_option( 'elementor_onboarding_pending' );
+	        update_option( 'elementor_onboarded', true );
 	    }
 	}
 	add_action('activated_plugin', 'tmpcoder_avoid_elementor_redirection');

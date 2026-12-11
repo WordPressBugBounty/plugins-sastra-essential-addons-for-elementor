@@ -279,7 +279,7 @@ class Spexo_AI_Image_Generator {
             'ajax_url' => admin_url('admin-ajax.php'),
             'generate_action' => 'spexo_ai_generate_image',
             'generate_nonce' => wp_create_nonce('spexo_ai_generate_image_nonce'),
-            'settings_url' => admin_url('admin.php?page=spexo-ai-settings'),
+            'settings_url' => esc_url_raw( admin_url( 'admin.php?page=spexo-welcome&tab=settings#ai-settings' ) ),
             'icon_url' => TMPCODER_PLUGIN_URI . 'inc/modules/ai/assets/images/ai-translator.svg',
             'image_model' => $saved_image_model,
             'is_pro' => $is_pro,
